@@ -43,9 +43,6 @@ def is_known():
 
 
 
-
-
-# ---------------------------- UI SETUP ------------------------------- #
 window = Tk()
 window.title("Flash Cards")
 window.config(padx=50, pady=50, bg=BACKGROUND_COLOR)
